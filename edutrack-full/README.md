@@ -120,8 +120,3 @@ Changes in this version:
 - Redesigned the interface with a minimal, professional blue theme (new stylesheet, navbar and landing page)
 - Added this README, screenshots and a `.gitignore`
 - Removed sample uploaded files from the repository
-
-## Author
-
-Asif Ahmed
-- GitHub: [asifahmed36](https://github.com/asifahmed36)
