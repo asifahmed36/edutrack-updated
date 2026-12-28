@@ -1,0 +1,3 @@
+
+edutrack/uploads/*/*
+!edutrack/uploads/*/.gitkeep
