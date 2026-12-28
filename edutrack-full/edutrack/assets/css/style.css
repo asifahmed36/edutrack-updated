@@ -1,0 +1,828 @@
+/* ==========================================================
+   EduTrack - minimal professional theme (blue)
+   ========================================================== */
+
+:root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-muted: #64748b;
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --primary-soft: #eff6ff;
+    --primary-ring: rgba(29, 78, 216, 0.18);
+    --success: #15803d;
+    --radius: 8px;
+    --radius-lg: 12px;
+}
+
+* {
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+    background: var(--surface) !important;
+    border-bottom: 1px solid var(--border) !important;
+    box-shadow: none !important;
+    padding: 0.7rem 0;
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+}
+
+.navbar-brand .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    border-radius: var(--radius);
+    font-weight: 500;
+    box-shadow: none !important;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: #fff;
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--border-strong);
+    background: var(--surface);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary-hover);
+}
+
+.btn-secondary {
+    background: var(--text);
+    border-color: var(--text);
+    color: #fff;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background: #1e293b;
+    border-color: #1e293b;
+    color: #fff;
+}
+
+.btn-outline-secondary,
+.btn-outline-dark {
+    color: var(--text);
+    border-color: var(--border-strong);
+    background: var(--surface);
+}
+
+.btn-outline-secondary:hover,
+.btn-outline-dark:hover,
+.btn-outline-secondary:focus,
+.btn-outline-dark:focus {
+    background: var(--bg);
+    border-color: var(--text-muted);
+    color: var(--text);
+}
+
+.btn-outline-success {
+    color: var(--success);
+    border-color: var(--border-strong);
+    background: var(--surface);
+}
+
+.btn-outline-success:hover,
+.btn-outline-success:focus {
+    background: #f0fdf4;
+    border-color: var(--success);
+    color: var(--success);
+}
+
+.btn-success {
+    background: var(--success);
+    border-color: var(--success);
+}
+
+/* Buttons that sit on a blue hero */
+.btn-light {
+    background: #fff;
+    border-color: #fff;
+    color: var(--primary);
+}
+
+.btn-light:hover {
+    background: var(--primary-soft);
+    border-color: var(--primary-soft);
+    color: var(--primary-hover);
+}
+
+.btn-outline-light {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.55);
+    background: transparent;
+}
+
+.btn-outline-light:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #fff;
+    color: #fff;
+}
+
+.btn-apply {
+    border-radius: var(--radius);
+}
+
+/* ---------- Forms ---------- */
+
+.form-label {
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: var(--text);
+    margin-bottom: 0.35rem;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    padding: 0.55rem 0.75rem;
+    color: var(--text);
+    background-color: var(--surface);
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-ring);
+}
+
+.form-check-input:checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.form-check-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-ring);
+}
+
+.form-note {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ---------- Cards and panels ---------- */
+
+.card,
+.content-panel,
+.card-lite,
+.detail-card,
+.stat-card,
+.journey-card,
+.job-table,
+.repeat-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: none;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.content-panel {
+    padding: 1.75rem;
+}
+
+.card-lite {
+    padding: 1.25rem;
+}
+
+.detail-card {
+    padding: 1.75rem;
+}
+
+.detail-card + .detail-card {
+    margin-top: 1.25rem;
+}
+
+.repeat-item {
+    padding: 1rem;
+    border-style: solid;
+    background: var(--bg);
+}
+
+.repeat-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.repeat-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+.profile-side .card-lite + .card-lite {
+    margin-top: 1rem;
+}
+
+.section-heading {
+    margin-bottom: 1.5rem;
+}
+
+.section-heading h1,
+.section-heading h2 {
+    margin-bottom: 0.25rem;
+}
+
+.section-heading p {
+    color: var(--text-muted);
+    margin-bottom: 0;
+}
+
+/* ---------- App layout (student / provider panels) ---------- */
+
+.app-container {
+    min-height: calc(100vh - 64px);
+}
+
+.app-layout {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.sidebar {
+    min-width: 230px;
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius-lg) !important;
+    align-self: flex-start;
+}
+
+.sidebar .list-group-item {
+    border: none;
+    border-radius: var(--radius);
+    padding: 0.55rem 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    background: transparent;
+}
+
+.sidebar .list-group-item i {
+    color: #94a3b8;
+}
+
+.sidebar .list-group-item + .list-group-item {
+    margin-top: 0.15rem;
+}
+
+.sidebar .list-group-item:hover {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.sidebar .list-group-item.active {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.sidebar .list-group-item.active i {
+    color: var(--primary);
+}
+
+.sidebar .bg-light {
+    background: var(--bg) !important;
+    border-color: var(--border) !important;
+}
+
+/* ---------- Stats ---------- */
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+}
+
+.stat-card {
+    padding: 1.1rem 1.25rem;
+}
+
+.stat-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-top: 0.25rem;
+    color: var(--text);
+}
+
+.timeline-lite {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.timeline-lite li + li {
+    border-top: 1px solid var(--border);
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+}
+
+.timeline-lite small {
+    color: var(--text-muted);
+}
+
+.avatar-badge {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--primary-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+/* ---------- Tables, badges, alerts ---------- */
+
+.table {
+    color: var(--text);
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.85rem 1rem;
+    border-bottom-color: var(--border);
+}
+
+.table thead th,
+.table-light {
+    background: var(--bg) !important;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border);
+}
+
+.table-hover tbody tr:hover {
+    background: var(--bg);
+}
+
+.badge {
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.alert {
+    border-radius: var(--radius);
+    border-width: 1px;
+}
+
+.app-footer {
+    text-align: center;
+    padding: 1.75rem 0 2.25rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+    margin-top: 2rem;
+    background: var(--surface);
+}
+
+/* ---------- Landing page ---------- */
+
+.landing-shell {
+    max-width: 1080px;
+}
+
+.landing-hero {
+    padding: 3rem 0 2rem;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.landing-hero h1 {
+    font-size: clamp(2rem, 4vw, 2.9rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    max-width: 18ch;
+}
+
+.landing-hero .lead {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 58ch;
+}
+
+.portal-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    height: 100%;
+}
+
+.portal-card h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+}
+
+.portal-card p {
+    color: var(--text-muted);
+}
+
+.portal-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+}
+
+.portal-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0;
+}
+
+.portal-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--text);
+    margin-bottom: 0.5rem;
+    font-size: 0.92rem;
+}
+
+.portal-list i {
+    color: var(--primary);
+}
+
+.stat-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border);
+}
+
+.stat-stack .stat span {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.stat-stack .stat strong {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.journey-card {
+    padding: 1.75rem;
+    height: 100%;
+}
+
+.journey-card h4 {
+    font-size: 1.15rem;
+    margin-bottom: 0.9rem;
+}
+
+.journey-card ul {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+    color: var(--text-muted);
+}
+
+.journey-card ul li + li {
+    margin-top: 0.35rem;
+}
+
+/* ---------- Flat blue hero bands (jobs, job details, apply) ---------- */
+
+.job-board-hero,
+.job-detail-hero,
+.apply-hero {
+    background: var(--primary);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.job-board-hero {
+    padding: 2.5rem;
+}
+
+.job-board-hero h1 {
+    color: #fff;
+    max-width: 24ch;
+    letter-spacing: -0.02em;
+}
+
+.job-board-hero .lead {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.02rem;
+    max-width: 62ch;
+}
+
+.job-board-hero .badge {
+    background: rgba(255, 255, 255, 0.16) !important;
+    color: #fff !important;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.job-metrics {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.job-metric {
+    min-width: 140px;
+}
+
+.job-detail-hero,
+.apply-hero {
+    padding: 2rem;
+}
+
+.job-detail-hero h1,
+.apply-hero h1 {
+    color: #fff;
+}
+
+.job-table {
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+.job-table .table-responsive {
+    margin: 0;
+}
+
+.job-table > .text-center {
+    padding: 3rem 1.5rem;
+}
+
+.company-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.company-avatar-lg {
+    width: 60px;
+    height: 60px;
+    font-size: 1.2rem;
+    background: #fff;
+}
+
+.deadline-chip {
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 0.35rem 0.7rem;
+}
+
+.job-detail-wrapper,
+.apply-wrapper {
+    max-width: 1080px;
+}
+
+.job-detail-tags .badge,
+.apply-tags .badge {
+    margin-right: 0.35rem;
+    margin-bottom: 0.35rem;
+    padding: 0.4rem 0.7rem;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.job-detail-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.job-detail-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 0.65rem;
+}
+
+.job-detail-list li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0.65em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+.job-detail-sidebar .job-meta-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-size: 0.92rem;
+}
+
+.job-detail-sidebar .job-meta-list li i {
+    width: 22px;
+    font-size: 1rem;
+    color: var(--primary);
+}
+
+.apply-summary .meta-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.apply-summary .meta-item:last-child {
+    border-bottom: none;
+}
+
+.apply-summary .label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+}
+
+.apply-summary .value {
+    font-weight: 600;
+}
+
+.resume-option .form-check-input {
+    margin-top: 0.4rem;
+}
+
+.resume-option .form-check-label {
+    font-weight: 500;
+}
+
+.resume-option small {
+    font-weight: 400;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 992px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .landing-hero {
+        padding-top: 2rem;
+    }
+
+    .job-board-hero,
+    .job-detail-hero,
+    .apply-hero {
+        padding: 1.5rem;
+    }
+
+    .detail-card,
+    .content-panel {
+        padding: 1.25rem;
+    }
+
+    .job-table table {
+        font-size: 0.9rem;
+    }
+
+    .stat-stack {
+        gap: 1.5rem;
+    }
+}
+
+/* Utility missing from Bootstrap 5.0 (added in 5.2) */
+.fw-semibold {
+    font-weight: 600 !important;
+}
+
+@media (min-width: 768px) {
+    .sidebar.col-md-2 {
+        flex: 0 0 260px;
+        width: 260px;
+    }
+}
