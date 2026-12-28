@@ -123,5 +123,5 @@ Changes in this version:
 
 ## Author
 
-Sheak Soliaman Munna
-- GitHub: [SS-Munna](https://github.com/SS-Munna)
+Asif Ahmed
+- GitHub: [asifahmed36](https://github.com/asifahmed36)
